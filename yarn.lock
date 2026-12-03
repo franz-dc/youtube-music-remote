@@ -9652,8 +9652,8 @@ __metadata:
   linkType: hard
 
 "jotai@npm:^3.0.0":
-  version: 3.0.1
-  resolution: "jotai@npm:3.0.1"
+  version: 3.1.0
+  resolution: "jotai@npm:3.1.0"
   peerDependencies:
     "@types/react": ">=18.0.0"
     react: ">=18.0.0"
@@ -9662,7 +9662,7 @@ __metadata:
       optional: true
     react:
       optional: true
-  checksum: 10c0/84b6adac2e3c8f7e8fd27c52f3206ceb1b22f9b46dfb81100b3765f652134399e91bfaee49a15e2e25083adf5638b8168aeb338234074e9c80955d51c231b456
+  checksum: 10c0/387ce66451a6403b85c198938735e3aec83ff393fc8659c60f7c3ed4bf275d3f765f0811d42a1fa71490c6e89af76d7b1a220e250b287de53f94a214c4b5cdc0
   languageName: node
   linkType: hard
 
